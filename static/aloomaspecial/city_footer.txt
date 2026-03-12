@@ -1,0 +1,47 @@
+<br><br><br><br>
+    <div class="containeralooma" id="contact">
+        <section class="boxalooma">
+        <div class="row">
+            <div class="col-12">
+                <h2 class="template4 h2alooma" style="margin-left: 0px; font-size: larger; font-family: Verdana, Geneva, Tahoma, sans-serif;">Frequently Asked Questions</h2>
+                <h4 class="template4 palooma" style="font-size:medium;">Do you service all 50 states?
+                </h4>
+                <p style="font-family: Verdana, Geneva, Tahoma, sans-serif;">Yes, we have a vast network of affiliate partners and distribution hubs that allow us to provide porta potty rental service in the continental United States. Whether you are in a major metro area or a rural county, we can likely get a unit to you.</p>
+                <h4 class="template4 palooma" style="font-size:large;">How many uses does a standard porta potty hold?
+                </h4>
+                <p style="font-family: Verdana, Geneva, Tahoma, sans-serif;">A standard unit typically has a 60-gallon tank which supports approximately 125 to 150 uses. For a standard 40-hour work week, we recommend one unit for every 10 workers to ensure the reliable portable bathrooms remain sanitary between weekly cleanings.</p>
+                <h4 class="template4 palooma" style="font-size:large;">Can these units be used in winter?
+                </h4>
+                <p style="font-family: Verdana, Geneva, Tahoma, sans-serif;">Absolutely. For rentals in colder regions like Minnesota or Maine, we mix a powerful salty brine or methanol solution into the tank water to prevent freezing. We also offer insulated covers for our portable toilet rental units to keep the wind out.</p>
+                <h4 class="template4 palooma" style="font-size:large;">What are the requirements for delivery?
+                </h4>
+                <p style="font-family: Verdana, Geneva, Tahoma, sans-serif;">We need a level surface and clear access for our service truck. The truck needs to get within 15-20 feet of the unit's location to perform pump-outs. We cannot lift units over fences or place them on soft, muddy ground that might cause sinking.</p>
+                <h4 class="template4 palooma" style="font-size:large;"> Do I need a permit to place a porta potty?
+                </h4>
+                <p style="font-family: Verdana, Geneva, Tahoma, sans-serif;">If you are placing the unit on your own private land, you usually do not need a permit. However, if you need to place a port o potty rental on a city sidewalk, street, or public easement, most municipalities nationwide will require a right-of-way permit.</p>
+                <div class="callalooma mx-auto"><a href="tel:870-306-3280">Click Here To Call Us (870) 306-3280</a></div>
+            </div>
+        </div>
+        </section>
+       </div>
+
+    <br><br><br><br>
+    <div class="containeralooma">
+        <section class="boxalooma" style="text-align: center;">
+        <h2 class="heading-with-line template4 h2alooma">#State Insights: Population,<br> Zip Codes, Influence, and Service Areas</h2>
+        <p>aloomaidcontentscity</p>
+        <p style="color:black;">Zip Codes in #State that we also serve: <i>aloomaidzip</i></p>
+        </section>
+    </div>
+
+    <br><br><br><br>
+    <div class="containeralooma" style="background-color: transparent; width: 100%;">
+        <section class="boxalooma" style="text-align: center;">
+        <h2 class="heading-with-line template4 h2alooma">Cities Close To #State That We Also Serve</h2>
+        <div class="row">
+            aloomaidcitycloseto
+        </div>
+        <br><br>
+        aloomaidembeddedmap
+        </section>
+    </div>
